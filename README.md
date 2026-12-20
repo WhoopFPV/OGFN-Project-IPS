@@ -1,12 +1,17 @@
 # OGFN Project IPs
-To everyone on this list, I have problems against you
+To some on this list, I have problems against you
 
 Elix: 
 <br>`92.6.220.116:3551`</br>
 `projectrelifeog69.duckdns.org`
 
-Pulse: api.pulsemp.de
+Pulse: 
+<br>`api.pulsemp.de`</br>
 
-Rune: runeog.site
+Rune: 
+<br>`runeog.site`</br>
+
+Project Volt:
+<br>`94.249.185.93:3551`</br>
 
 More soon
