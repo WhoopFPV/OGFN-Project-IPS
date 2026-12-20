@@ -11,7 +11,10 @@ Pulse:
 Rune: 
 <br>`runeog.site`</br>
 
-Project Volt:
+Volt:
 <br>`94.249.185.93:3551`</br>
+
+Jinx (.gg/jinxfn)
+<br>`62.129.150.91:3551`</br>
 
 More soon
