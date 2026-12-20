@@ -9,7 +9,7 @@ Pulse:
 <br>`api.pulsemp.de`</br>
 
 Rune: 
-<br>`runeog.site`</br>
+<br>`runefn.de`</br>
 
 Volt:
 <br>`94.249.185.93:3551`</br>
